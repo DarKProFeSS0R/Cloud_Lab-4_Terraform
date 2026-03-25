@@ -1,0 +1,28 @@
+# Terraform тимчасові файли
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
+
+# Секрети та налаштування (якщо створювали)
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+
+# AWS сертифікати та логи
+.aws/
+credentials
+access_keys.txt
+
+# Python тимчасові файли
+__pycache__/
+*.py[cod]
+*$py.class
+/modules/lambda/app.zip
+
+# Тимчасові файли Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
